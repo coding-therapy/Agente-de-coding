@@ -1,0 +1,11 @@
+{
+  "name": "opencode",
+  "install": "./.cursor/install.sh",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "bun run dev:web"
+    }
+  ],
+  "ports": [5173, 4096]
+}
